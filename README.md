@@ -106,8 +106,13 @@ The notebook contains data preparation, exploratory analysis, visualizations, fi
 
 The original source datasets are required to reproduce the analysis.
 
-## Business Recommendations
 
+## Final Project Presentation
+
+[View Full Project Presentation (PDF)](retail_inventory_final_presentation.pdf)
+
+The presentation includes detailed analysis, business insights, financial simulations, interactive dashboards, and strategic recommendations.
+## Business Recommendations
 ### Short-Term
 
 - Prioritize high-value, long-aged inventory.
