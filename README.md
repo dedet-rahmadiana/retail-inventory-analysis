@@ -87,15 +87,15 @@ A controlled pilot is recommended before wider implementation.
 ## Interactive Tableau Dashboards
 
 ### 1. Retail Inventory Performance Dashboard
-
+![Retail Inventory Performance Dashboard](retail_inventory_dashboard.png)
 [View Interactive Dashboard](https://public.tableau.com/views/Dashboard1_17959645615160/InventoryPerformanceDashboard)
 
 ### 2. Return Risk & Profitability Dashboard
-
+![Return Risk and Profitability Dashboard](return_risk_dashboard.png)
 [View Interactive Dashboard](https://public.tableau.com/views/ReturnRiskProfitabilityDashboard/ReturnRiskProfitability)
 
 ### 3. Bundling & Financial Simulation Dashboard
-
+![Bundling and Financial Simulation Dashboard](financial_simulation_dashboard.png)
 [View Interactive Dashboard](https://public.tableau.com/views/BundlingFInancialSimulationDashboard/RetailBundlingandFinancialSimulationDashboard)
 
 ## Python Notebook
